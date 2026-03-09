@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Iceland&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Bruno+Ace+SC&family=Iceland&family=Londrina+Outline&display=swap');
+
 * {
   margin: 0;
   padding: 0;
@@ -24,7 +26,7 @@ body {
 }
 
 .logo img {
-  width: 75px;
+  width: 95px;
 }
 
 .cart {
@@ -61,7 +63,7 @@ body {
 
 .banner-overlay h2 {
   color: #222;
-  font-size: 26px;
+  font-size: 35px;
   font-weight: bold;
 }
 
@@ -154,8 +156,9 @@ body {
 
   transition: 0.3s;
 
-  font-size: 23px;
+  font-size: 25px;
 }
+
 
 .card button:hover {
   background-color: #1f1b2e;
@@ -171,10 +174,12 @@ body {
   padding: 12px 30px;
   border: none;
   background-color: #1f1b2e;
-  color: white;
+  color: rgb(255, 255, 255);
   border-radius: 6px;
   cursor: pointer;
-  font-size: 28px;
+  font-size: 35px;
+  font-family: "Londrina Outline", sans-serif;
+  font-style: oblique;
 }
 
 .footer {
